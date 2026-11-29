@@ -43,7 +43,7 @@ fold 2·4는 [17, 10, 1, 1]이다. Granulocyte_traffic이 기질로 옮겨 가 �
 
 호중구 계열과 골수계 유인 신호가 fold마다 옮겨 다니는 이유는 이 시그니처들이 CXCL8·CXCL5·IL6 같은 유전자를 기질 쪽 시그니처(Angiogenesis, Protumor_cytokines)와 공유해서 공발현만으로는 경계가 애매해서였을수 있다.
 
-6-4. G7
+### 6-4. G7
 
 G7은 fold에 따라 크기는 비슷하지만 큰 그룹 밖 signature는 매번 달랐다.
 
